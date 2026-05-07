@@ -1,2 +1,2 @@
-# QA-RUNNER
-QA Automation Tracker is a Python-based web tool that runs Selenium and Appium test files, streams live output, and stores results in a local database with a dashboard for tracking test history and statistics.
+QA Automation Tracker is a lightweight, local test execution and tracking system built with Python. It allows users to upload and run Selenium, Appium, or any pytest-based test files directly from a web interface, view live terminal output as tests execute, and automatically stores every result in a SQLite database. The dashboard provides test history, pass/fail statistics, duration tracking, and filtering by tool or status — making it easy to monitor automation coverage over time.
+
