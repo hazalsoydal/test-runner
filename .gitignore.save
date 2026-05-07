@@ -1,0 +1,7 @@
+node_modules/
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+qa_runner.db
+__pycache__/
+.DS_Store
