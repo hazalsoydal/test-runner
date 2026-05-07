@@ -1,10 +1,10 @@
-# ⚡ QA Runner — Gerçek pytest Execution Tracker
+# QA Runner — Gerçek pytest Execution Tracker
 
 Testleri **gerçekten çalıştıran**, sonuçları SQLite'a kaydeden ve Streamlit UI'da gösteren bir QA takip sistemi.
 
 ---
 
-## 📁 Proje Yapısı
+##  Proje Yapısı
 
 ```
 qa_runner/
@@ -22,7 +22,7 @@ qa_runner/
 
 ---
 
-## 🚀 Kurulum & Çalıştırma
+## Kurulum & Çalıştırma
 
 ```bash
 # 1. Bağımlılıkları kur
@@ -36,7 +36,7 @@ Tarayıcında **http://localhost:8501** açılır.
 
 ---
 
-## 🔄 Nasıl Kullanılır
+## Nasıl Kullanılır
 
 1. Sol panelden `.py` uzantılı bir pytest dosyası yükle
 2. **▶ Run pytest** butonuna bas
@@ -47,7 +47,7 @@ Tarayıcında **http://localhost:8501** açılır.
 
 ---
 
-## 🧪 Kendi Test Dosyanı Yazma
+## Kendi Test Dosyanı Yazma
 
 ```python
 # my_login_test.py
@@ -71,7 +71,7 @@ Bu dosyayı sisteme yükle → Run → Sonuçlar otomatik kaydedilir.
 
 ---
 
-## 🗄️ SQL Kavramları (Staj'da Öğrendiğin)
+## SQL Kavramları (Staj'da Öğrendiğin)
 
 | Sorgu | Nerede Kullanıldı |
 |---|---|
@@ -84,7 +84,7 @@ Bu dosyayı sisteme yükle → Run → Sonuçlar otomatik kaydedilir.
 
 ---
 
-## ⚙️ runner.py Nasıl Çalışıyor?
+## runner.py Nasıl Çalışıyor?
 
 ```python
 subprocess.run([
